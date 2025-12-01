@@ -1,4 +1,5 @@
 import { Mail } from "lucide-react";
+import { Link } from "wouter";
 
 export default function Footer() {
   return (
@@ -39,9 +40,15 @@ export default function Footer() {
             <span>Echtfell-Bommel & Fellaccessoires aus Manufakturarbeit</span>
           </div>
           
-          <div className="flex flex-col items-center md:items-end gap-2">
-            <a href="mailto:info@elliesky.de" className="hover:text-primary transition-colors">info@elliesky.de</a>
-            <span>&copy; {new Date().getFullYear()} ELLIESKY. All rights reserved.</span>
+          <div className="flex flex-col items-center md:items-end gap-4">
+            <div className="flex gap-4">
+              <Link href="/datenschutz" className="hover:text-primary transition-colors">Datenschutz</Link>
+              <Link href="/impressum" className="hover:text-primary transition-colors">Impressum</Link>
+            </div>
+            <div className="flex gap-4">
+              <a href="mailto:info@elliesky.de" className="hover:text-primary transition-colors">info@elliesky.de</a>
+              <span>&copy; {new Date().getFullYear()} ELLIESKY. All rights reserved.</span>
+            </div>
           </div>
         </div>
       </div>
