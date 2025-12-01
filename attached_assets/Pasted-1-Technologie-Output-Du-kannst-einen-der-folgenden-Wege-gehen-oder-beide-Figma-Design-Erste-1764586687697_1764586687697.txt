@@ -1,0 +1,217 @@
+1. Technologie / Output
+
+Du kannst einen der folgenden Wege gehen (oder beide):
+
+Figma-Design
+
+Erstelle ein detailliertes Onepage-Design (Desktop + Mobile) in Figma:
+
+Layout, Typografie, Farben, Abstände, States (Hover, Active, Focus).
+
+Notiere Interaktions- und Animations-Spezifikationen (Parallax, Scroll-Animation, Hover-Effekte).
+
+Ziel: Ein Figma-File, aus dem man direkt in Code (React/Tailwind) umsetzen kann.
+
+Frontend-Code (React + Tailwind bevorzugt)
+
+Alternativ oder zusätzlich: Eine React Single Page mit Tailwind CSS.
+
+Struktur als Komponenten (Hero, About, Benefits, CTA, Footer).
+
+Keine zusätzlichen Animation-Libraries (GSAP etc.), nur React + Tailwind + natives JS/CSS.
+
+Wenn du kein React nimmst, dann sauberes HTML + CSS + JS in einer Datei.
+
+Bitte im Prompt-Ergebnis klar machen, welchen Weg du gehst (Figma-Design, React+Tailwind oder beides).
+
+2. Look & Feel
+
+Dark Theme, aber warm:
+
+Tiefe, dunkle Hintergründe (dunkles Violett/Braun/Anthrazit).
+
+Warme Akzente in Creme, Beige, Gold, Rose (als Referenz: #f7c58d, #f5a6c7, Off-White-Töne).
+
+Glassmorphism: halbtransparente Panels mit Blur, feinen Rahmen, leichten Glows.
+
+Stimmung:
+
+Mischung aus: High-End Fashion Brand + Future UI.
+
+Weich, flauschig, luxuriös, aber gleichzeitig modern, technisch sauber.
+
+Keine „billigen“ Effekte; alles subtil und hochwertig.
+
+Schriften:
+
+Headline-Font wie Russo One, Syncopate, Space Grotesk Bold/Medium o. Ä. für Logo und große Überschriften.
+
+Fließtext: Space Grotesk, Inter, oder ähnlich moderne Grotesk-Schrift.
+
+Fonts über Google Fonts einbinden.
+
+3. Struktur der Onepage
+3.1. Hero-Bereich (Startbereich)
+
+Großer, zentraler ELLIESKY-Schriftzug im Outline-/Kontur-Stil.
+
+Logo-Animation:
+
+Beim Laden der Seite „fliegen“ abstrakte Partikel/„Fellfragmente“ (Shards) von außen nach innen und bilden den Schriftzug ELLIESKY.
+
+Nach dem Zusammenbau „schwebt“ der Schriftzug leicht (soft floating animation in 3D).
+
+Rundherum abstrakte 3D-Formen:
+
+Rechtecke, weich abgerundete Panels, gläserne Kacheln – erinnern abstrakt an Fellflächen / Produktkarten.
+
+Reagieren auf Mausbewegung mit Parallax (unterschiedliche Tiefenebenen).
+
+Drehen sich bei Scroll minimal, als würden sie sich im Raum „mitbewegen“.
+
+Zentrale CTA:
+
+Große Button in der Mitte unter dem Logo, Text auf Deutsch:
+
+Hauptbutton: „Jetzt Bommel entdecken“
+
+Beim Klick smooth scroll zur Produkt-/Über-Section.
+
+Kurzer Untertitel im Hero, der ELLIESKY erklärt (auf Deutsch, grob im Stil):
+
+„Handverlesene Echtfell-Bommel aus deutscher Manufaktur – jedes Stück ein Unikat, gefertigt für Mützen, Taschen, Schlüsselanhänger und deine DIY-Projekte.“
+
+3.2. Section „Über die Bommel“ (About)
+
+Überschrift: z. B. „Über ELLIESKY Bommel“
+
+1–3 Absätze auf Deutsch, Inhalt:
+
+handverlesene Echtfell-Bommel
+
+ca. 14 cm Durchmesser (XXL)
+
+jeder Bommel ein Unikat (unterschiedliche Zeichnung, Spitzen, Streifen)
+
+gefertigt in deutscher Manufaktur mit spezieller Nähtechnik für perfekte Rundung & Haltbarkeit
+
+weiche Haptik, volles Volumen, keine sichtbaren Nähte.
+
+Layout: links Text, rechts stilisierte „Produktkarten“ oder Platzhalter für Produktbilder, die optional später mit Fotos ersetzt werden können (z. B. weißer Bommel mit schwarzen Spitzen, gestreifte Variante).
+
+3.3. Section „Warum ELLIESKY“ (Vorteile)
+
+Überschrift: „Warum ELLIESKY“
+
+Mehrere Cards (z. B. 3–4), jeweils mit:
+
+kleinem Icon/Abstraktion
+
+Titel (z. B. „Unikate durch natürliche Zeichnung“, „XXL-Volumen mit Flausch“, „Ideal für DIY & kleine Labels“, „Qualität, die man fühlt“)
+
+kurzem deutschen Beschreibungstext (2–4 Zeilen).
+
+Rechts/links davon ein erklärender Textblock, z. B.:
+
+Fokus auf kleine Labels / DIY-Stricker:innen
+
+Mehrwert gegenüber Massenware
+
+Option, später Shops (Amazon, elliesky.de) anzubinden.
+
+3.4. Abschließender CTA-Block
+
+Kurzer motivierender Text (deutsch), z. B.:
+
+„Bereit für deinen eigenen ELLIESKY Bommel? Starte mit deinem Lieblingslook und baue dir deine persönliche Bommel-Kollektion auf.“
+
+Zwei Call-to-Actions:
+
+Button: „Bommel ansehen“ (scrollt hoch zum Hero oder zur Produktansicht).
+
+Sekundäre Action als Link-Button: „Direkt Kontakt aufnehmen“ (mailto-Link).
+
+3.5. Footer
+
+Inhalte:
+
+© ELLIESKY + aktuelles Jahr (per JS dynamisch).
+
+Kurztext: „Echtfell-Bommel & Fellaccessoires aus Manufakturarbeit“.
+
+Kontakt:
+
+Website: elliesky.de
+
+Email: info@elliesky.de
+
+4. Interaktion, Animation & Performance
+
+Bitte alle vorgeschlagenen Verbesserungen berücksichtigen:
+
+Parallax & Scroll-Effekte performant
+
+Mausbewegung:
+
+Parallax nur mit requestAnimationFrame (kein flutendes Event-Handling).
+
+Leicht gedrosselt, damit auf High-DPI-Screens flüssig bleibt.
+
+Scroll:
+
+Leichte Rotationen/Transformationen der abstrakten Rechtecke, ebenfalls via requestAnimationFrame.
+
+Respektiere prefers-reduced-motion
+
+Media Query @media (prefers-reduced-motion: reduce) implementieren:
+
+Dauer von Animationen drastisch reduzieren oder Animationen komplett deaktivieren.
+
+Parallax-/Scroll-basierte Transforms in diesem Modus abschalten.
+
+Zugänglichkeit (Accessibility)
+
+Semantische HTML-Struktur (Header, Main, Section, Footer).
+
+Fokus-Styling für alle interaktiven Elemente (:focus-visible mit klar erkennbarem Outline).
+
+Buttons mit type="button" (damit es später in Formularen kein „submit“-Problem gibt).
+
+Wenn du z. B. Active-Toggles nutzt: ARIA-Attribute (aria-pressed, aria-label etc.) korrekt setzen.
+
+Kontraste ausreichend hoch (Text gut lesbar auf dunklem Hintergrund).
+
+SEO & Meta
+
+<html lang="de"> setzen.
+
+Sinnvolle <title> und <meta name="description"> auf Deutsch, z. B.:
+
+Title: „ELLIESKY Originals – Echtfell-Bommel & Fellaccessoires“
+
+Description: kurzer Satz über handverlesene Echtfell-Bommel aus deutscher Manufaktur.
+
+Responsives Design
+
+Optimiert für Desktop, Tablet und Mobile (Breakpoints klar definieren).
+
+Navigation für Mobile ggf. als einfache, schlanke Variante (kein riesiges Burger-Menü nötig, aber sauber lesbar).
+
+5. Einschränkungen / Vorgaben
+
+Keine externen JS-Animation-Libraries (kein GSAP, Framer Motion etc.).
+
+Wenn du React + Tailwind nutzt:
+
+Tailwind-Konfiguration möglichst schlank (keine unnötigen Plugins).
+
+Animationen & Transforms mit Tailwind-Utilities + Custom CSS.
+
+Wenn du ein Figma-Design erstellst:
+
+Saubere Layer-Struktur, benannte Komponenten, Auto-Layout wo sinnvoll.
+
+Dokumentiere Animationen (Hover, Scroll, Parallax) in einem separaten Notes/Spec-Frame.
+
+Kurz gesagt:
+Erstelle auf Basis dieser Anforderungen ein Konzept (Design in Figma und/oder React+Tailwind-Implementierung) für eine einseitige, dunkle, futuristisch-exklusive Landingpage für ELLIESKY Echtfell-Bommel, die sowohl visuell „Wow“ ist (3D/Parallax/Glassmorphism) als auch technisch sauber, performant, zugänglich und auf Deutsch klar erklärt, was das Produkt ist – mit starken Call-to-Actions.
