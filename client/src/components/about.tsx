@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import pompomDetail from "@assets/pompom-detail.png";
-import pompomLifestyle from "@assets/pompom-lifestyle.png";
+import pompomWhite from "@assets/generated_images/white_fur_pompom_with_black_tips.png";
+import pompomBeige from "@assets/generated_images/beige_fur_pompom.png";
 
 export default function About() {
   return (
@@ -44,12 +44,12 @@ export default function About() {
               transition={{ duration: 1 }}
               className="absolute top-0 right-0 w-3/4 glass-panel p-4 rounded-2xl z-10 transform hover:scale-105 transition-transform duration-500"
             >
-              <div className="aspect-square rounded-xl overflow-hidden bg-white">
-                <img src={pompomDetail} alt="Weißer Bommel Detail" className="w-full h-full object-contain hover:scale-110 transition-transform duration-700" />
+              <div className="aspect-square rounded-xl overflow-hidden bg-black/20">
+                <img src={pompomWhite} alt="Weißer Bommel" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
               </div>
               <div className="mt-4">
-                <h3 className="text-xl font-bold text-foreground">Arctic Detail</h3>
-                <p className="text-sm text-muted-foreground">Jedes Haar perfekt platziert</p>
+                <h3 className="text-xl font-bold text-foreground">Arctic White</h3>
+                <p className="text-sm text-muted-foreground">Mit schwarzen Spitzen</p>
               </div>
             </motion.div>
 
@@ -60,12 +60,12 @@ export default function About() {
               transition={{ duration: 1, delay: 0.2 }}
               className="absolute bottom-0 left-0 w-3/4 glass-panel p-4 rounded-2xl z-20 transform hover:scale-105 transition-transform duration-500"
             >
-              <div className="aspect-[4/3] rounded-xl overflow-hidden bg-black/20">
-                <img src={pompomLifestyle} alt="Bommel Lifestyle" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
+              <div className="aspect-square rounded-xl overflow-hidden bg-black/20">
+                <img src={pompomBeige} alt="Beige Bommel" className="w-full h-full object-cover hover:scale-110 transition-transform duration-700" />
               </div>
               <div className="mt-4">
-                <h3 className="text-xl font-bold text-foreground">Lifestyle Collection</h3>
-                <p className="text-sm text-muted-foreground">Perfekt für Mützen & Taschen</p>
+                <h3 className="text-xl font-bold text-foreground">Golden Nature</h3>
+                <p className="text-sm text-muted-foreground">Natürliche Melierung</p>
               </div>
             </motion.div>
           </div>
